@@ -19,7 +19,6 @@ class DicePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     var leftDiceNumber = 5;
-    var rightDiceNumber = 5;
 
     return Center(
       child: Row(
