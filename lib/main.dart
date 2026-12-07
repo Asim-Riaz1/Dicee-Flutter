@@ -35,7 +35,7 @@ class _DicePageState extends State<DicePage> {
             child: TextButton(
                 onPressed: () {
                   setState(() {
-                    leftDiceNumber = 6;
+                    leftDiceNumber = 2;
                     print('diceNumber = $leftDiceNumber');
                   });
                 },
