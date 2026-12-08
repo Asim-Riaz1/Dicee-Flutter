@@ -36,8 +36,8 @@ class _DicePageState extends State<DicePage> {
 
   @override
   Widget build(BuildContext context) {
-    leftDiceNumber = 2;
-    rightDiceNumber = 2;
+    leftDiceNumber = 3;
+    rightDiceNumber = 3;
     return Center(
       child: Row(
         children: [
