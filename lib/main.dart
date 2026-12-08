@@ -1,3 +1,4 @@
+import 'dart:math';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -24,29 +25,35 @@ class DicePage extends StatefulWidget {
 
 class _DicePageState extends State<DicePage> {
   int leftDiceNumber = 1;
+  int rightDiceNumber = 1;
+
+  void changeDiceFace() {
+    setState(() {
+      leftDiceNumber = Random().nextInt(6) + 1;
+      rightDiceNumber = Random().nextInt(6) + 1;
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
     leftDiceNumber = 2;
+    rightDiceNumber = 2;
     return Center(
       child: Row(
         children: [
           Expanded(
             child: TextButton(
                 onPressed: () {
-                  setState(() {
-                    leftDiceNumber = 2;
-                    print('diceNumber = $leftDiceNumber');
-                  });
+                  changeDiceFace();
                 },
                 child: Image.asset('images/dice$leftDiceNumber.png')),
           ),
           Expanded(
             child: TextButton(
                 onPressed: () {
-                  print('Right button got pressed!');
+                  changeDiceFace();
                 },
-                child: Image.asset('images/dice1.png')),
+                child: Image.asset('images/dice$rightDiceNumber.png')),
           ),
         ],
       ),
